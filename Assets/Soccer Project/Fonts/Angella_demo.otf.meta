@@ -1,0 +1,23 @@
+fileFormatVersion: 2
+guid: 99eab8f58dcd4a7498d607fc6fd7b113
+TrueTypeFontImporter:
+  externalObjects: {}
+  serializedVersion: 4
+  fontSize: 16
+  forceTextureCase: -2
+  characterSpacing: 0
+  characterPadding: 1
+  includeFontData: 1
+  fontNames:
+  - Angella
+  fallbackFontReferences:
+  - {fileID: 12800000, guid: 5786bba346dfbfb42966a7be7a90c3e8, type: 3}
+  - {fileID: 12800000, guid: 34ac735c844112948b658b663aa9a498, type: 3}
+  customCharacters: 
+  fontRenderingMode: 0
+  ascentCalculationMode: 1
+  useLegacyBoundsCalculation: 0
+  shouldRoundAdvanceValue: 1
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
